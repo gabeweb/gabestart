@@ -167,7 +167,7 @@ var cards = [
       "Microsoft To Do": "https://to-do.live.com/tasks/myday",
       Monoleaf: "https://web.monoleaf.org/",
       Notanic: "https://app.notanic.com/",
-      NotesHub: "https://www.noteshub.app/notebooks",
+      NotesHub: "https://web.noteshub.app/",
       Notion: "https://notion.so",
       OneDrive: "https://onedrive.live.com/?view=1",
       "Outlook Calendar": "https://calendar.live.com/calendar/0/",
