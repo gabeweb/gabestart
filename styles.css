@@ -811,7 +811,7 @@ span.info-connector {
   white-space: nowrap;
   overflow: hidden;
   display: inline-flex;
-  text-transform: lowercase;
+  text-transform: uppercase;
   color: var(--green);
   padding: 0 0.5em;
   margin: 0 0.75em;

@@ -21,14 +21,14 @@
 
     <!-- JQUERY REQUIRED FOR LAST.FM SCROBBLER -->
     <script type="text/javascript" src="scripts/jquery.min.js"></script>
-
+    <script type="text/javascript" src="scripts/lastfm.jquery.js"></script>
     <script type="text/javascript">
       $(document).ready(function () {
         $("#playingInfo").nowplaying({
           username: "gabeweb",
           lbUsername: "gabeweb",
           refresh: 30,
-          notplayingtext: "nothing playing",
+          notplayingtext: '<p class="playing-not">See recently played tracks on: <a href="https://last.fm/user/gabeweb" target="_blank">last.fm/user/gabeweb</a></p>',
         });
       });
     </script>
