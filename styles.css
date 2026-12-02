@@ -818,8 +818,10 @@ span.info-connector {
   font-weight: bold;
 }
 
-.playing-not a,
-.playing-info a {
+#playingInfo p.playing-not a,
+p.playing-not a {
+  display: inline-block;
+  margin: 0 0.4em;
   text-decoration: underline;
 }
 
