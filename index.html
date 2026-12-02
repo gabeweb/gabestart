@@ -24,21 +24,14 @@
 
     <script type="text/javascript" src="scripts/lastfm.jquery.js"></script>
     <script type="text/javascript">
-      /*<![CDATA[*/ $(document).ready(function () {
-        $("#lastBox").lastplayed({
-          apikey: "518602081119232574d506e55f6d2892",
+      $(document).ready(function () {
+        $("#nowPlayingBox").nowplaying({
           username: "gabeweb",
-          limit: 5,
+          lbUsername: "gabeweb",
           refresh: 30,
+          notplayingtext: "nothing playing",
         });
-        $("#playingInfo").nowplaying({
-          apikey: "518602081119232574d506e55f6d2892",
-          username: "gabeweb",
-          refresh: 60,
-          notplayingtext:
-            '<p class="playing-not"><span style="animation: blink 1s infinite; animation-direction: alternate; color: var(--green);">//</span> Not scrobbling yet...</p>',
-        });
-      }); /*]]>*/
+      });
     </script>
   </head>
 
