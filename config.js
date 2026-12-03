@@ -114,6 +114,7 @@ var cards = [
       "Hype Machine": "https://hypem.com",
       "i have no tv": "https://ihavenotv.com/",
       "Last.fm": "https://last.fm",
+      ListenBrainz: "https://listenbrainz.org/",
       "Movies Found Online": "https://moviesfoundonline.com/",
       Odysee: "https://odysee.com/",
       Pitchfork: "https://pitchfork.com",
